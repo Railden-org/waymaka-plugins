@@ -1,0 +1,20 @@
+{
+  "name": "waymaka-prod",
+  "interface": {
+    "displayName": "Waymaka (prod)"
+  },
+  "plugins": [
+    {
+      "name": "waymaka",
+      "source": {
+        "source": "local",
+        "path": "./waymaka"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

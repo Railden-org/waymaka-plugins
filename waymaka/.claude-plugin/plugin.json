@@ -1,0 +1,16 @@
+{
+  "name": "waymaka",
+  "version": "0.1.0",
+  "description": "Your career record, saved jobs, matches and résumés in Waymaka, for your own AI assistant, with résumés tailored only from your own evidence.",
+  "author": {
+    "name": "Waymaka",
+    "url": "https://waymaka.com"
+  },
+  "homepage": "https://waymaka.com",
+  "keywords": ["career", "resume", "jobs", "job search"],
+  "license": "MIT",
+  "documentationUrl": "https://waymaka.com/agents/",
+  "privacyPolicyUrl": "https://waymaka.com/privacy/",
+  "termsOfServiceUrl": "https://waymaka.com/terms/",
+  "supportUrl": "https://waymaka.com/support/"
+}

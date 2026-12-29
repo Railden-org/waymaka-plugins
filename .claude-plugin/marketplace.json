@@ -1,0 +1,16 @@
+{
+  "name": "waymaka-prod",
+  "owner": {
+    "name": "Waymaka"
+  },
+  "metadata": {
+    "description": "Waymaka for Claude Code, on the prod stage."
+  },
+  "plugins": [
+    {
+      "name": "waymaka",
+      "source": "./waymaka",
+      "description": "Your career record, saved jobs, matches and résumés in Waymaka, for your own AI assistant, with résumés tailored only from your own evidence."
+    }
+  ]
+}
