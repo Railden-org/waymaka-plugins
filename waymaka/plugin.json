@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "waymaka",
+  "version": "0.1.0",
+  "description": "Your career record, saved jobs, matches and résumés in Waymaka, for your own AI assistant, with résumés tailored only from your own evidence.",
+  "author": {
+    "name": "Waymaka",
+    "url": "https://waymaka.com"
+  },
+  "homepage": "https://waymaka.com",
+  "keywords": ["career", "resume", "jobs", "job search"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Waymaka",
+        "shortDescription": "Evidence-based résumé matching",
+        "longDescription": "Waymaka keeps your working life in one record: your profile, the jobs you save, how each job matches your profile and résumé, and your résumés and their versions. Your assistant reads the matches, tailors a résumé from what your profile shows, and saves each change as a new version you can restore. Waymaka scores and stores; it has no AI of its own, and when your assistant saves a résumé it refuses a number or name that the cited profile entries, your profile and the version it builds on do not state.",
+        "category": "Productivity",
+        "capabilities": [
+          "Save jobs from a link or pasted text",
+          "Match a job against your profile and résumé",
+          "Tailor a résumé from your own evidence",
+          "Check a résumé's structure and writing"
+        ],
+        "websiteURL": "https://waymaka.com",
+        "privacyPolicyURL": "https://waymaka.com/privacy/",
+        "termsOfServiceURL": "https://waymaka.com/terms/",
+        "supportURL": "https://waymaka.com/support/",
+        "defaultPrompt": [
+          "Match my latest saved job in Waymaka and tell me what my résumé is missing.",
+          "Save this job to Waymaka and suggest which résumé to tailor for it.",
+          "Log a win from this week on my Waymaka profile."
+        ]
+      }
+    }
+  }
+}

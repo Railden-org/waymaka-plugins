@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "waymaka": {
+      "type": "http",
+      "url": "https://api.waymaka.com/mcp"
+    }
+  }
+}
