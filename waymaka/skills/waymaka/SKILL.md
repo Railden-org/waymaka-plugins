@@ -37,11 +37,12 @@ them in order.
 1. Save a job the person gives you or asks you to save with `waymaka_save_job`:
    - for a link, send the link. When it answers `already_saved`, tell them and work with the job
      already in their list;
-   - for pasted text, send the text with the role and company the person confirmed. Without them
-     it answers `confirm_details` with what the text proposes, for the person to confirm.
+   - for pasted text, send it as `job.text` with the role and company the person confirmed.
+     Without them it answers `confirm_details` with what the text proposes, for the person to
+     confirm.
 
-   When a link can't be read (`needs_paste`), ask the person to paste the job and save that with
-   the same link as `sourceUrl`.
+   When a link can't be read (`needs_paste`), ask the person to paste the job and save that as
+   `job.text` with the same link as `sourceUrl`.
 
 2. Saving matches the job and answers its requirements' cases. To match a job again (a stale one,
    one saved without matching, or after the person's profile or résumé changed), save it again with
